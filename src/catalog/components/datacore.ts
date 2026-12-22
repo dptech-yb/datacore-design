@@ -1,6 +1,6 @@
 import type { ComponentDoc } from "../types";
 
-/** DataCore 专属组件：引用、Agent 活动、确认面板、运行状态等平台差异化组件。 */
+/** 数据中台专属组件：引用、Agent 活动、确认面板、运行状态等平台差异化组件。 */
 export const datacoreComponents: ComponentDoc[] = [
   {
     id: "citation",
@@ -205,7 +205,7 @@ const { locatedId, locate } = useCitationLocator();
   source={{
     id: "src-041",
     title: "电导率优化第 3 轮实验结果",
-    publisher: "DataCore 实验平台",
+    publisher: "数据中台实验平台",
     updatedAt: "2026-09-18 14:32",
     accessibility: "available",
   }}
@@ -295,7 +295,7 @@ const { locatedId, locate } = useCitationLocator();
     content: [
       "标题使用来源原始名称，不改写、不翻译。",
       "更新时间精确到分钟；相对时间（3 天前）只作辅助，不单独使用。",
-      "发布方写全称（DataCore 实验平台），不用缩写或内部代号。",
+      "发布方写全称（数据中台实验平台），不用缩写或内部代号。",
     ],
     dos: [
       "更新时间与发布方同时展示，缺一不可。",

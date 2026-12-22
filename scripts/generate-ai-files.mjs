@@ -110,10 +110,10 @@ if (errors.length > 0) {
 /* ---------------- component-registry.json ---------------- */
 const registry = {
   $schema: "https://json-schema.org/draft/2020-12/schema",
-  name: "DataCore Design",
+  name: "Piloteye Data Design",
   version: "0.9.0",
   generated: new Date().toISOString().slice(0, 10),
-  purpose: "Machine-readable UI contracts for DataCore product surfaces. Synthetic examples only.",
+  purpose: "Machine-readable UI contracts for Piloteye Data product surfaces. Synthetic examples only.",
   source: "Generated from src/catalog — do not edit by hand.",
   categories: componentCategories.map((c) => ({ id: c.id, name: c.name, chineseName: c.chineseName })),
   components: componentDocs.map((doc) => ({
@@ -150,9 +150,9 @@ const registry = {
 };
 
 /* ---------------- llms.txt ---------------- */
-const llmsTxt = `# DataCore Design
+const llmsTxt = `# Piloteye Data Design
 
-> Public design-system reference for the DataCore main platform. Synthetic examples only.
+> Public design-system reference for the Piloteye Data main platform. Synthetic examples only.
 
 ## Read first
 
@@ -169,7 +169,7 @@ const llmsTxt = `# DataCore Design
 
 ## Product context
 
-DataCore is a data-governance and intelligent-collaboration platform for projects, experiments, structured data, agent recommendations, execution systems, and auditable results.
+Piloteye Data is a data-governance and intelligent-collaboration platform for projects, experiments, structured data, agent recommendations, execution systems, and auditable results.
 
 ## Non-negotiable interaction rules
 
@@ -200,7 +200,7 @@ Use \`llms-full.txt\` for props, states, and implementation examples.
 const section = (title) => `\n${"=".repeat(72)}\n${title}\n${"=".repeat(72)}\n`;
 const bullet = (items) => items.map((item) => `  - ${item}`).join("\n");
 
-const llmsFull = `# DataCore Design — full design contract
+const llmsFull = `# Piloteye Data Design — full design contract
 # Generated from src/catalog on ${registry.generated}. Do not edit by hand.
 # Companion files: llms.txt (navigation), component-registry.json (machine-readable).
 ${section("1. DESIGN PRINCIPLES")}

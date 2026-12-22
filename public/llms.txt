@@ -1,6 +1,6 @@
-# DataCore Design
+# Piloteye Data Design
 
-> Public design-system reference for the DataCore main platform. Synthetic examples only.
+> Public design-system reference for the Piloteye Data main platform. Synthetic examples only.
 
 ## Read first
 
@@ -17,7 +17,7 @@
 
 ## Product context
 
-DataCore is a data-governance and intelligent-collaboration platform for projects, experiments, structured data, agent recommendations, execution systems, and auditable results.
+Piloteye Data is a data-governance and intelligent-collaboration platform for projects, experiments, structured data, agent recommendations, execution systems, and auditable results.
 
 ## Non-negotiable interaction rules
 
@@ -33,7 +33,7 @@ DataCore is a data-governance and intelligent-collaboration platform for project
 
 - Overview: `#/`
 - Foundations: `#/foundations/color`, `#/foundations/typography`, `#/foundations/spacing-layout`, `#/foundations/radius-elevation`, `#/foundations/icons`, `#/foundations/motion`, `#/foundations/responsive`, `#/foundations/accessibility`
-- Components (66): 通用(11) / 布局(4) / 导航(8) / 数据录入(14) / 数据展示(9) / 反馈(5) / 覆盖层(3) / DataCore 专属(12)
+- Components (66): 通用(11) / 布局(4) / 导航(8) / 数据录入(14) / 数据展示(9) / 反馈(5) / 覆盖层(3) / 数据中台专属(12)
 - Patterns: `#/patterns/agent-confirmation`, `#/patterns/data-import`, `#/patterns/citation-source`, `#/patterns/project-permission`, `#/patterns/reservation-scheduling`, `#/patterns/run-status-logs`, `#/patterns/audit-versioning`
 - Templates: `#/templates/list-page`, `#/templates/detail-page`, `#/templates/form-wizard`, `#/templates/task-workbench`, `#/templates/data-import-page`, `#/templates/agent-workspace`
 

@@ -1,4 +1,4 @@
-// 源自 shadcn/ui（MIT，shadcn@2.3.0 new-york），已套 DataCore 令牌。改动：当前页 outline→secondary。（默认文案已中文化、遮罩改语义色）
+// 源自 shadcn/ui（MIT，shadcn@2.3.0 new-york），已套用数据中台令牌。改动：当前页 outline→secondary。（默认文案已中文化、遮罩改语义色）
 import * as React from "react"
 import { ChevronLeft, ChevronRight, MoreHorizontal } from "lucide-react"
 

@@ -34,7 +34,7 @@ export function DesignSculpture() {
 
       const viewer = document.createElement("model-viewer") as ModelViewerElement;
       viewer.setAttribute("src", modelPath);
-      viewer.setAttribute("alt", "由相同模数单元组成的 DataCore 设计雕塑，可拖拽旋转查看");
+      viewer.setAttribute("alt", "由相同模数单元组成的数据中台设计雕塑，可拖拽旋转查看");
       viewer.setAttribute("camera-controls", "");
       viewer.setAttribute("touch-action", "pan-y");
       viewer.setAttribute("interaction-prompt", "none");
@@ -88,7 +88,7 @@ export function DesignSculpture() {
             className="sculpture-poster"
             width="1024" height="1024" loading="eager" decoding="async"
             src="./models/modular-form.webp"
-            alt="由相同模数单元组成的 DataCore 设计雕塑"
+            alt="由相同模数单元组成的数据中台设计雕塑"
           />
         )}
         <div className="sculpture-viewer-host" ref={hostRef} aria-hidden={viewerState !== "ready"} />

@@ -1,5 +1,5 @@
 /**
- * DataCore Design catalog data model.
+ * Piloteye Data Design catalog data model.
  *
  * These files are the single source of truth for the site navigation, the
  * component detail pages, the search index and the generated AI contract

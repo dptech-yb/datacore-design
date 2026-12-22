@@ -539,7 +539,7 @@ function CodeBlockBasic() {
     <CodeBlock
       className="max-w-2xl"
       language="bash"
-      code="$ datacore runs submit --project project-042 --dataset ds-118"
+      code="$ pd project list"
       onCopy={() => toast.success("已复制命令")}
     />
   );

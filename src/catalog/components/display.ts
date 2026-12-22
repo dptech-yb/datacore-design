@@ -962,7 +962,7 @@ import { toast } from "@/components/ui/sonner";
 
 <CodeBlock
   language="bash"
-  code="$ datacore runs submit --project project-042 --dataset ds-118"
+  code="$ pd project list"
   onCopy={() => toast.success("已复制命令")}
 />`,
         preview: "code-block/basic",

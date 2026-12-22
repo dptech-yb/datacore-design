@@ -54,9 +54,9 @@ function initialDark() {
 }
 function Brand() {
   return (
-    <a className="brand" href="#/" aria-label="DataCore Design 首页">
+    <a className="brand" href="#/" aria-label="Piloteye Data Design 首页">
       <img src="./brand/datacore-logo.png" alt="" width="32" height="32" />
-      <strong>DataCore</strong>
+      <strong>Piloteye Data</strong>
       <span>Design</span>
     </a>
   );
@@ -130,7 +130,7 @@ export default function App() {
   useEffect(() => {
     setMobileOpen(false);
     setSection("");
-    document.title = `${breadcrumb} · DataCore Design`;
+    document.title = `${breadcrumb} · Piloteye Data Design`;
     const anchor = new URLSearchParams(window.location.hash.split("?")[1]).get(
       "section",
     );
@@ -330,7 +330,7 @@ export default function App() {
           </div>
           {!isHome && (
             <footer className="site-footer">
-              <span>DataCore Design</span>
+              <span>Piloteye Data Design</span>
               <span>公开设计参考 · MIT License</span>
             </footer>
           )}

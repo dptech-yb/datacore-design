@@ -1,8 +1,8 @@
-# DataCore Design agent guide
+# Piloteye Data Design agent guide
 
 ## Scope
 
-This repository is a public, sanitized design-system reference for the DataCore main platform. It is not the DataCore production application and must not contain credentials, private URLs, user data, experiment data, or unredacted internal API payloads.
+This repository is a public, sanitized design-system reference for the Piloteye Data main platform. It is not the Piloteye Data production application and must not contain credentials, private URLs, user data, experiment data, or unredacted internal API payloads.
 
 ## Architecture: single source of truth
 

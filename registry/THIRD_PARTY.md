@@ -1,6 +1,6 @@
 # 第三方代码
 
-`ui/` 中标注“源自 shadcn/ui”的文件来自 https://github.com/shadcn-ui/ui （标签 shadcn@2.3.0，`apps/www/registry/new-york/ui/`），按 MIT 许可使用，已改为 DataCore 令牌，改动写在各文件首行。这些文件此后作为本库代码维护，不追随上游。
+`ui/` 中标注“源自 shadcn/ui”的文件来自 https://github.com/shadcn-ui/ui （标签 shadcn@2.3.0，`apps/www/registry/new-york/ui/`），按 MIT 许可使用，已改为 数据中台令牌，改动写在各文件首行。这些文件此后作为本库代码维护，不追随上游。
 
 MIT License
 

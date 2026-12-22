@@ -1,4 +1,4 @@
-// 源自 shadcn/ui（MIT，shadcn@2.3.0 new-york），已套 DataCore 令牌。改动：新增 info/success/warning/danger 语义变体。
+// 源自 shadcn/ui（MIT，shadcn@2.3.0 new-york），已套用数据中台令牌。改动：新增 info/success/warning/danger 语义变体。
 import * as React from "react"
 import { cva, type VariantProps } from "class-variance-authority"
 
@@ -12,7 +12,7 @@ const alertVariants = cva(
         default: "bg-background text-foreground",
         destructive:
           "border-destructive/50 text-destructive dark:border-destructive [&>svg]:text-destructive",
-        // DataCore 语义变体：浅底 + 同色图标，正文保持前景色便于阅读
+        // 数据中台语义变体：浅底 + 同色图标，正文保持前景色便于阅读
         info: "border-primary/25 bg-primary-soft [&>svg]:text-primary",
         success: "border-success/25 bg-success-soft [&>svg]:text-success",
         warning: "border-warning/30 bg-warning-soft [&>svg]:text-warning",

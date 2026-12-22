@@ -1,5 +1,5 @@
-# DataCore Design — full design contract
-# Generated from src/catalog on 2026-10-20. Do not edit by hand.
+# Piloteye Data Design — full design contract
+# Generated from src/catalog on 2026-12-22. Do not edit by hand.
 # Companion files: llms.txt (navigation), component-registry.json (machine-readable).
 
 ========================================================================
@@ -27,7 +27,7 @@ Non-negotiable rules:
 ## Color 色彩 (#/foundations/color)
 颜色只表达语义，不负责装饰：品牌蓝用于动作，绿/黄/红/紫/橙各归其位。
 ### 语义优先
-DataCore 的颜色系统按语义组织，而不是按色相组织。同一个“成功”在浅色和深色主题中都读得出来，同一屏里不出现两种表达同一语义的颜色。
+数据中台的颜色系统按语义组织，而不是按色相组织。同一个“成功”在浅色和深色主题中都读得出来，同一屏里不出现两种表达同一语义的颜色。
 页面用白色与低饱和中性灰建立层级，主色只用于动作、链接与选中态；深色模式由同一套令牌切换，语义不变。组件里只写语义类名（bg-primary、text-muted-foreground、bg-success-soft…），不写色值。
 ### 语义角色
 每个语义色只承担一种含义，不能跨语义混用。
@@ -5802,7 +5802,7 @@ Examples:
   
   <CodeBlock
     language="bash"
-    code="$ datacore runs submit --project project-042 --dataset ds-118"
+    code="$ pd project list"
     onCopy={() => toast.success("已复制命令")}
   />
   --- highlight (variant) 行号与高亮行
@@ -7190,7 +7190,7 @@ Responsive:
 Content guidelines:
   - 标题使用来源原始名称，不改写、不翻译。
   - 更新时间精确到分钟；相对时间（3 天前）只作辅助，不单独使用。
-  - 发布方写全称（DataCore 实验平台），不用缩写或内部代号。
+  - 发布方写全称（数据中台实验平台），不用缩写或内部代号。
 
 Do:
   - 更新时间与发布方同时展示，缺一不可。
@@ -7210,7 +7210,7 @@ Examples:
     source={{
       id: "src-041",
       title: "电导率优化第 3 轮实验结果",
-      publisher: "DataCore 实验平台",
+      publisher: "数据中台实验平台",
       updatedAt: "2026-09-18 14:32",
       accessibility: "available",
     }}
