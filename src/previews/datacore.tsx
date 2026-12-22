@@ -108,7 +108,7 @@ function CitationBusiness() {
 const baseSource: SourceInfo = {
   id: "src-041",
   title: "电导率优化第 3 轮实验结果",
-  publisher: "DataCore 实验平台",
+  publisher: "数据中台实验平台",
   updatedAt: "2026-09-18 14:32",
   accessibility: "available",
 };
@@ -140,7 +140,7 @@ function SourceCardAccess() {
 function SourceCardBusiness() {
   const sources: SourceInfo[] = [
     baseSource,
-    { id: "src-043", title: "优化策略摘要 · run-28003", publisher: "DataCore 实验平台", updatedAt: "2026-09-19 11:07", accessibility: "available" },
+    { id: "src-043", title: "优化策略摘要 · run-28003", publisher: "数据中台实验平台", updatedAt: "2026-09-19 11:07", accessibility: "available" },
   ];
   return (
     <div className="demo-stack">

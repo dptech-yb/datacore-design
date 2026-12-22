@@ -45,8 +45,8 @@ export const componentCategories: CategoryDoc[] = [
   },
   {
     id: "datacore",
-    name: "DataCore",
-    chineseName: "DataCore 专属",
+    name: "Piloteye Data",
+    chineseName: "数据中台专属",
     description: "引用、Agent 活动、确认面板、运行状态等平台差异化组件。",
   },
 ];

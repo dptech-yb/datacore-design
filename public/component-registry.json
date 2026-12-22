@@ -1,9 +1,9 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "name": "DataCore Design",
+  "name": "Piloteye Data Design",
   "version": "0.9.0",
-  "generated": "2026-10-20",
-  "purpose": "Machine-readable UI contracts for DataCore product surfaces. Synthetic examples only.",
+  "generated": "2026-12-22",
+  "purpose": "Machine-readable UI contracts for Piloteye Data product surfaces. Synthetic examples only.",
   "source": "Generated from src/catalog — do not edit by hand.",
   "categories": [
     {
@@ -43,8 +43,8 @@
     },
     {
       "id": "datacore",
-      "name": "DataCore",
-      "chineseName": "DataCore 专属"
+      "name": "Piloteye Data",
+      "chineseName": "数据中台专属"
     }
   ],
   "components": [

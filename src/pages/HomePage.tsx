@@ -24,7 +24,7 @@ export function HomePage() {
       <section className="hero">
         <div className="hero-copy">
           <a className="release-link" href="#/start">
-            <span>DataCore Design</span>
+            <span>Piloteye Data Design</span>
             <span>设计系统 0.9</span>
             <ArrowUpRight size={14} />
           </a>
@@ -47,7 +47,7 @@ export function HomePage() {
             </a>
           </div>
           <div className="hero-note">
-            <span>为 DataCore 而设计</span>
+            <span>为数据中台而设计</span>
             <span>为每一次协作而打磨</span>
           </div>
         </div>
@@ -207,7 +207,7 @@ export function HomePage() {
       <footer className="home-footer">
         <a href="#/" className="brand">
           <img src="./brand/datacore-logo.png" alt="" />
-          <strong>DataCore</strong>
+          <strong>Piloteye Data</strong>
           <span>Design</span>
         </a>
         <span>公开设计参考 · 示例均为合成数据</span>

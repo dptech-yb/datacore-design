@@ -1,4 +1,4 @@
-name: Deploy DataCore Design to GitHub Pages
+name: Deploy Piloteye Data Design to GitHub Pages
 
 on:
   push:

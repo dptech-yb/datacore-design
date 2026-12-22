@@ -1,4 +1,4 @@
-# DataCore modular form
+# Piloteye Data modular form
 
 This folder contains the editable Blender source for the homepage visual study.
 It is intentionally geometry-only: no production data, private URLs, or product state is encoded in the model.

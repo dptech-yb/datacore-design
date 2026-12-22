@@ -6,8 +6,8 @@
     {
       "name": "theme",
       "type": "registry:style",
-      "title": "DataCore 主题",
-      "description": "DataCore 令牌：浅/深两套 CSS 变量 + Tailwind 3 preset。先装它，再装组件。",
+      "title": "数据中台主题",
+      "description": "数据中台令牌：浅/深两套 CSS 变量 + Tailwind 3 preset。先装它，再装组件。",
       "dependencies": [
         "tailwindcss-animate",
         "@fontsource-variable/inter"

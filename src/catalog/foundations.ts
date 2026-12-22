@@ -14,7 +14,7 @@ export const foundationDocs: ArticleDoc[] = [
         id: "semantic",
         heading: "语义优先",
         body: [
-          "DataCore 的颜色系统按语义组织，而不是按色相组织。同一个“成功”在浅色和深色主题中都读得出来，同一屏里不出现两种表达同一语义的颜色。",
+          "数据中台的颜色系统按语义组织，而不是按色相组织。同一个“成功”在浅色和深色主题中都读得出来，同一屏里不出现两种表达同一语义的颜色。",
           "页面用白色与低饱和中性灰建立层级，主色只用于动作、链接与选中态；深色模式由同一套令牌切换，语义不变。组件里只写语义类名（bg-primary、text-muted-foreground、bg-success-soft…），不写色值。",
         ],
         preview: "color/semantic",

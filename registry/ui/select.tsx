@@ -1,4 +1,4 @@
-// 源自 shadcn/ui（MIT，shadcn@2.3.0 new-york），已套 DataCore 令牌。改动：触发器高度 36→32px，与输入框一致；占位色改用 data-[placeholder]（Radix 不用原生 placeholder）。
+// 源自 shadcn/ui（MIT，shadcn@2.3.0 new-york），已套用数据中台令牌。改动：触发器高度 36→32px，与输入框一致；占位色改用 data-[placeholder]（Radix 不用原生 placeholder）。
 import * as React from "react"
 import * as SelectPrimitive from "@radix-ui/react-select"
 import { Check, ChevronDown, ChevronUp } from "lucide-react"

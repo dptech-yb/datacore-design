@@ -1,4 +1,4 @@
-// 源自 shadcn/ui（MIT，shadcn@2.3.0 new-york），已套 DataCore 令牌。改动：底色用反色 foreground/background（原版 bg-primary 在 shadcn 主题里是近黑色，在我们主题里是品牌蓝，不适合提示）。
+// 源自 shadcn/ui（MIT，shadcn@2.3.0 new-york），已套用数据中台令牌。改动：底色用反色 foreground/background（原版 bg-primary 在 shadcn 主题里是近黑色，在我们主题里是品牌蓝，不适合提示）。
 import * as React from "react"
 import * as TooltipPrimitive from "@radix-ui/react-tooltip"
 

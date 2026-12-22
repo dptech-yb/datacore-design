@@ -28,7 +28,7 @@ function ColorSemantic() {
         ))}
       </div>
       <div>
-        <div className="mb-1.5 text-xs text-muted-foreground">DataCore Blue 色阶（600 = 主色 #2563EB）</div>
+        <div className="mb-1.5 text-xs text-muted-foreground">Piloteye Data Blue 色阶（600 = 主色 #2563EB）</div>
         <div className="grid grid-cols-10 gap-1">
           {SCALE.map((k) => (
             <div key={k} className="grid gap-1">

@@ -1,6 +1,6 @@
 # Contributing
 
-感谢你改进 DataCore Design。这个仓库优先维护设计语言和可复用组件契约，而不是复制某个产品页面。
+感谢你改进 Piloteye Data Design。这个仓库优先维护设计语言和可复用组件契约，而不是复制某个产品页面。
 
 ## 提交前检查
 

@@ -1,4 +1,4 @@
-// 源自 shadcn/ui（MIT，shadcn@2.3.0 new-york），已套 DataCore 令牌。改动：上下月按钮 outline→secondary。
+// 源自 shadcn/ui（MIT，shadcn@2.3.0 new-york），已套用数据中台令牌。改动：上下月按钮 outline→secondary。
 import * as React from "react"
 import { ChevronLeft, ChevronRight } from "lucide-react"
 import { DayPicker } from "react-day-picker"
