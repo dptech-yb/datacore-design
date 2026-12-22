@@ -8,9 +8,9 @@
     "lucide-react"
   ],
   "registryDependencies": [
-    "https://design.datacore.dp.cd.mba/r/utils.json",
-    "https://design.datacore.dp.cd.mba/r/button.json",
-    "https://design.datacore.dp.cd.mba/r/progress.json"
+    "https://pd-design.dp.cd.mba/r/utils.json",
+    "https://pd-design.dp.cd.mba/r/button.json",
+    "https://pd-design.dp.cd.mba/r/progress.json"
   ],
   "files": [
     {

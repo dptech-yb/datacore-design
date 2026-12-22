@@ -5,7 +5,7 @@
   "title": "Skeleton 骨架屏",
   "dependencies": [],
   "registryDependencies": [
-    "https://design.datacore.dp.cd.mba/r/utils.json"
+    "https://pd-design.dp.cd.mba/r/utils.json"
   ],
   "files": [
     {

@@ -132,7 +132,7 @@ function statusLabel(status: ComponentDoc["status"]) {
   return { stable: "Stable", beta: "Beta", experimental: "Experimental" }[status];
 }
 
-const REGISTRY_BASE = "https://design.datacore.dp.cd.mba/r";
+const REGISTRY_BASE = "https://pd-design.dp.cd.mba/r";
 const REGISTRY_NAMES = new Set(registry.items.map((item) => item.name));
 /** 文档 id 与组件源名称不一致时在这里对齐。 */
 const REGISTRY_ALIAS: Record<string, string> = {
