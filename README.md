@@ -6,7 +6,7 @@
 
 ## 在线站点
 
-- GitHub Pages: <https://design.datacore.dp.cd.mba/>
+- GitHub Pages: <https://pd-design.dp.cd.mba/>
 - AI 导航：[`public/llms.txt`](./public/llms.txt)
 - 完整契约：[`public/llms-full.txt`](./public/llms-full.txt)
 - 组件注册表：[`public/component-registry.json`](./public/component-registry.json)
@@ -43,13 +43,13 @@ npm run build
 ## 组件源（registry，进行中）
 
 `registry/` 是可直接装进业务项目的组件源码（shadcn/ui 写法：Radix + Tailwind 3 + cva，只用语义令牌）。
-`npm run registry` 生成 `public/r/*.json`，随站点发布到 `https://design.datacore.dp.cd.mba/r/`。
+`npm run registry` 生成 `public/r/*.json`，随站点发布到 `https://pd-design.dp.cd.mba/r/`。
 
 在业务项目里安装（两种方式读同一份 JSON）：
 
 ```bash
 # 官方 CLI（需能访问 ui.shadcn.com）
-npx shadcn@2.3.0 add https://design.datacore.dp.cd.mba/r/theme.json https://design.datacore.dp.cd.mba/r/button.json
+npx shadcn@2.3.0 add https://pd-design.dp.cd.mba/r/theme.json https://pd-design.dp.cd.mba/r/button.json
 # 离线脚本（不依赖外网，默认不覆盖已有文件，升级加 --force 后看 git diff）
-curl -O https://design.datacore.dp.cd.mba/r/add.mjs && node add.mjs https://design.datacore.dp.cd.mba/r theme button select
+curl -O https://pd-design.dp.cd.mba/r/add.mjs && node add.mjs https://pd-design.dp.cd.mba/r theme button select
 ```

@@ -4,7 +4,7 @@
   "type": "registry:ui",
   "title": "Card 卡片",
   "registryDependencies": [
-    "https://design.datacore.dp.cd.mba/r/utils.json"
+    "https://pd-design.dp.cd.mba/r/utils.json"
   ],
   "files": [
     {

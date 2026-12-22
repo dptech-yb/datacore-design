@@ -2,7 +2,7 @@
 /**
  * Piloteye Data UI 安装脚本（shadcn CLI 的离线替代，读同一套 registry JSON）。
  *   node dc-ui-add.mjs <registry 根 URL 或本地目录> <组件名...> [--cwd 目标项目] [--force]
- * 例：node dc-ui-add.mjs https://design.datacore.dp.cd.mba/r button select --cwd ./frontend
+ * 例：node dc-ui-add.mjs https://pd-design.dp.cd.mba/r button select --cwd ./frontend
  * 递归解析 registryDependencies，写入文件，最后打印需要 npm install 的依赖。
  * 默认不覆盖已存在的文件（升级时加 --force，再用 git diff 审改动）。
  */

@@ -2,7 +2,7 @@ import { BookOpen, Check, CheckCircle2, Clipboard, CircleAlert, Code2, FileText,
 import { useEffect, useState, type ReactNode } from "react";
 import { navigate } from "../router";
 
-const REGISTRY = "https://design.datacore.dp.cd.mba/r";
+const REGISTRY = "https://pd-design.dp.cd.mba/r";
 
 function CopyBlock({ code, label }: { code: string; label?: string }) {
   return (

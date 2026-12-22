@@ -1,7 +1,7 @@
 {
   "$schema": "https://ui.shadcn.com/schema/registry.json",
   "name": "datacore",
-  "homepage": "https://design.datacore.dp.cd.mba",
+  "homepage": "https://pd-design.dp.cd.mba",
   "items": [
     {
       "name": "theme",

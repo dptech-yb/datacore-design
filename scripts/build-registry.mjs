@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * 把 registry/ 下的组件源码打成 shadcn 自定义 registry：public/r/<name>.json + public/r/registry.json。
- * 主站安装：npx shadcn@2.3.0 add https://design.datacore.dp.cd.mba/r/button.json
+ * 主站安装：npx shadcn@2.3.0 add https://pd-design.dp.cd.mba/r/button.json
  * registryDependencies 里的短名会被展开成本站完整 URL，使 CLI 能递归拉取。
  * 同时校验：每个文件存在、组件之间依赖可解析、组件源码只用语义色（不出现 Tailwind 原色）。
  */
@@ -11,7 +11,7 @@ import path from "node:path";
 const root = process.cwd();
 const src = path.join(root, "registry");
 const out = path.join(root, "public", "r");
-const BASE = process.env.REGISTRY_BASE_URL || "https://design.datacore.dp.cd.mba/r";
+const BASE = process.env.REGISTRY_BASE_URL || "https://pd-design.dp.cd.mba/r";
 const manifest = JSON.parse(readFileSync(path.join(src, "registry.json"), "utf8"));
 const names = new Set(manifest.items.map((i) => i.name));
 const RAW_COLOR = /\b(?:bg|text|border|ring|fill|stroke|from|to|via)-(?:slate|gray|zinc|neutral|stone|red|orange|amber|yellow|lime|green|emerald|teal|cyan|sky|blue|indigo|violet|purple|fuchsia|pink|rose)-\d{2,3}\b/;
